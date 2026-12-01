@@ -1,17 +1,15 @@
 -- Byte and Bite: sample-data insertion script
 -- Run proj_cre.sql first, then run this file.
--- Customer phone/email values are NULL because those values were not available
--- in the working details used to prepare these scripts.
 
 PRAGMA foreign_keys = ON;
 
 INSERT INTO customer (CustomerID, CustomerName, CustomerPhone, CustomerEmail) VALUES
-(1, 'Jon Snow', NULL, NULL),
-(2, 'Jerry Spring', NULL, NULL),
-(3, 'Bob Barnard', NULL, NULL),
-(4, 'Walter White', NULL, NULL),
-(5, 'Hank Smith', NULL, NULL),
-(6, 'Bobby Boy', NULL, NULL);
+(1, 'Jon Snow', '443-665-2383', 'jon@gmail.com'),
+(2, 'Jerry Spring', '202-224-8968', 'jerryspring@yahoo.com'),
+(3, 'Bob Barnard', '123-456-7890', 'bobbarn@gmail.com'),
+(4, 'Walter White', '240-776-1285', 'waltwhi@outlook.com'),
+(5, 'Hank Smith', '202-112-2291', 'hanks@gmail.com'),
+(6, 'Bobby Boy', '443-896-6005', 'bobboy@gmail.com');
 
 INSERT INTO employee (EmployeeID, EmployeeName, EmployeePhone, EmployeeRole) VALUES
 (1, 'Alex Morgan', '4105550101', 'Manager'),
